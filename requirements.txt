@@ -21,3 +21,6 @@ markdown==3.8
 plotly==6.0.1
 kaleido==0.2.1
 websockets==11.0.3
+pandas==2.2.3
+openpyxl==3.1.5
+pytest==8.3.3
